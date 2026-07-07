@@ -6,9 +6,12 @@ First stated by René Descartes in 1643, the theorem is most elegantly expressed
 
 As we discussed earlier, the curvature (\(k\)) of a circle is the reciprocal of its radius (\(r\)):
 
+
+$$
 \[
 k = \frac{1}{r}
 \]
+$$
 
 A small circle has a large curvature (it bends a lot), while a large circle has a small curvature. A straight line can be thought of as a circle with infinite radius, so its curvature is **zero**.
 
@@ -16,9 +19,9 @@ A small circle has a large curvature (it bends a lot), while a large circle has 
 
 For four mutually tangent circles with curvatures \(k_1, k_2, k_3,\) and \(k_4\), Descartes' theorem states:
 
-\[
+$$
 (k_1 + k_2 + k_3 + k_4)^2 = 2(k_1^2 + k_2^2 + k_3^2 + k_4^2)
-\]
+$$
 
 If you know the curvatures of three circles (\(k_1, k_2, k_3\)), you can solve for the fourth (\(k_4\)) using this version of the formula:
 
@@ -62,12 +65,12 @@ Imagine two circles of radius 1 are sitting on a flat table, touching each other
 
 Using the formula:
 
-\[
+$$
 k_4 = (0 + 1 + 1) \pm 2\sqrt{(0)(1) + (1)(1) + (0)(1)}
 \]
 \[
 k_4 = 2 \pm 2\sqrt{1} = 2 \pm 2
-\]
+$$
 
 This gives two solutions:
 
